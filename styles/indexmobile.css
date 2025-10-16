@@ -1,0 +1,30 @@
+.container{
+    background-color: aliceblue;
+    padding-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6%;
+    align-items: center;
+    color: black;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.note{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45%;
+    border-radius: 6%;
+    width: 450px;
+    flex-direction: column;
+    background-color: hsl(217, 19%, 38%);
+    padding: 45px;
+}
+button{
+    background-color: black;
+}
+img{
+    width: 100%;
+}
